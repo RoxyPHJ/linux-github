@@ -14,4 +14,4 @@ github push-push feature/1
 
 new2
 
-C2🔥⭐️ feature/ex
+C3🔥⭐️👍 feature/ex
